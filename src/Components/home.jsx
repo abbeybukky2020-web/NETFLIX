@@ -4,8 +4,8 @@ import Hero from './hero'
 function Home() {
     return(
         <>
-        <Navbar/>
-        <Hero/>
+            <Navbar/>
+            <Hero/>
         </>
     )
 }
